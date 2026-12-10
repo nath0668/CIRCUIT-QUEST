@@ -325,9 +325,8 @@ function checkCircuit() {
   <h3>🔐 SECRET CLUE UNLOCKED</h3>
 
   <p>
-  "I store electrical energy and provide
-  power to your circuit.
-  Find me to discover the next mystery!"
+  "You can now proceed to the next mission!"
+  "Think of the mathematical symbol π. What are its first three digits?"
   </p>
 
   <h2> NEXT OBJECT: BROWN ENVELOPE</h2>
